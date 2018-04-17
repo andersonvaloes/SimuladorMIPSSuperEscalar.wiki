@@ -1,5 +1,5 @@
 # Welcome to the SimuladorMIPSSuperEscalar wiki!
-<br>GUI</br>
+GUI
 Resources
 dataStructure
 debbug
